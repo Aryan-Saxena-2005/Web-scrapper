@@ -1,0 +1,781 @@
+,name,rating,reviews,sector,location
+0,TCS,3.3,(1.1L),IT Services & Consulting,Bangalore / Bengaluru +437 other locations
+1,Accenture,3.7,(70.8k),IT Services & Consulting,Bangalore / Bengaluru +254 other locations
+2,Wipro,3.6,(62.8k),IT Services & Consulting,Hyderabad / Secunderabad +370 other locations
+3,Cognizant,3.6,(59.7k),IT Services & Consulting,Hyderabad / Secunderabad +229 other locations
+4,Capgemini,3.7,(51.3k),IT Services & Consulting,Bangalore / Bengaluru +183 other locations
+5,HDFC Bank,3.8,(50.3k),Banking,Mumbai +1815 other locations
+6,Infosys,3.5,(47k),IT Services & Consulting,Bangalore / Bengaluru +245 other locations
+7,ICICI Bank,4.0,(45k),Banking,Mumbai +1436 other locations
+8,HCLTech,3.4,(44.2k),IT Services & Consulting,Chennai +226 other locations
+9,Tech Mahindra,3.4,(42.2k),IT Services & Consulting,Hyderabad / Secunderabad +336 other locations
+10,Genpact,3.6,(40.6k),IT Services & Consulting,Hyderabad / Secunderabad +182 other locations
+11,Teleperformance,3.8,(36.3k),BPO,Mumbai +254 other locations
+12,Axis Bank,3.6,(32.1k),Banking,Mumbai +1497 other locations
+13,Jio,4.3,(31.6k),Telecom,Mumbai +1860 other locations
+14,Concentrix Corporation,3.6,(31.4k),BPO,Bangalore / Bengaluru +178 other locations
+15,Amazon,3.9,(30.6k),Internet,Bangalore / Bengaluru +521 other locations
+16,iEnergizer,4.6,(27.4k),BPO,Noida +51 other locations
+17,Reliance Retail,3.9,(26.9k),Retail,Mumbai +1149 other locations
+18,LTIMindtree,3.6,(25.5k),IT Services & Consulting,Bangalore / Bengaluru +146 other locations
+19,IBM,3.9,(25.2k),IT Services & Consulting,Bangalore / Bengaluru +160 other locations
+20,HDB Financial Services,3.9,(25k),NBFC,Mumbai +1085 other locations
+21,Larsen & Toubro Limited,3.9,(23.1k),Engineering & Construction,Chennai +752 other locations
+22,Deloitte,3.7,(22.2k),Management Consulting,Hyderabad / Secunderabad +185 other locations
+23,Kotak Mahindra Bank,3.6,(21.7k),Banking,Mumbai +681 other locations
+24,Reliance Industries,4.0,(19.7k),Oil & Gas,Jamnagar +811 other locations
+25,Vodafone Idea,3.9,(17.4k),Telecom,Pune +700 other locations
+26,Bharti Airtel,3.8,(16.8k),Telecom,Gurgaon / Gurugram +787 other locations
+27,BYJU'S,3.2,(16.6k),EdTech,Bangalore / Bengaluru +322 other locations
+28,WNS,3.3,(14.7k),IT Services & Consulting,Pune +65 other locations
+29,Tata Motors,4.1,(13.9k),Automobile,Pune +507 other locations
+30,IDFC FIRST Bank,3.9,(13.8k),Banking,Mumbai +710 other locations
+31,Ernst & Young,3.4,(13.8k),Management Consulting,Bangalore / Bengaluru +131 other locations
+32,AU Small Finance Bank,3.9,(13.8k),Banking,Jaipur +778 other locations
+33,IndusInd Bank,3.4,(13.8k),Banking,Mumbai +788 other locations
+34,Flipkart,3.9,(12.6k),Internet,Bangalore / Bengaluru +559 other locations
+35,Bajaj Finserv,3.9,(12.5k),NBFC,Pune +1160 other locations
+36,Muthoot FinCorp,4.5,(12k),NBFC,Bangalore / Bengaluru +1086 other locations
+37,PwC,3.3,(11.9k),Management Consulting,Bangalore / Bengaluru +132 other locations
+38,Mahindra & Mahindra,4.0,(11.8k),Automobile,Pune +558 other locations
+39,DXC Technology,3.6,(11.7k),IT Services & Consulting,Bangalore / Bengaluru +133 other locations
+40,Infosys BPM,3.5,(11.7k),BPO,Bangalore / Bengaluru +95 other locations
+41,HDFC Life,3.9,(11.6k),Insurance,Mumbai +695 other locations
+42,Bandhan Bank,3.7,(10.5k),Banking,Kolkata +991 other locations
+43,Conneqt Business Solutions,3.6,(10.1k),BPO,Hyderabad / Secunderabad +264 other locations
+44,Mphasis,3.3,(10k),IT Services & Consulting,Bangalore / Bengaluru +63 other locations
+45,Yes Bank,3.7,(9.8k),Banking,Mumbai +540 other locations
+46,Tata Steel,4.0,(9.7k),Iron & Steel,Jamshedpur +226 other locations
+47,Quess,3.8,(9.4k),Recruitment,Bangalore / Bengaluru +739 other locations
+48,Asian Paints,3.9,(9.2k),Chemicals,Mumbai +547 other locations
+49,Startek,3.1,(9.2k),BPO,Bangalore / Bengaluru +107 other locations
+50,UltraTech Cement,4.1,(9.1k),Building Material,Mumbai +531 other locations
+51,Paytm,3.2,(9.1k),FinTech,Noida +416 other locations
+52,Shriram Finance,4.0,(8.9k),NBFC,Chennai +1104 other locations
+53,Maruti Suzuki,4.2,(8.8k),Automobile,Gurgaon / Gurugram +446 other locations
+54,Bajaj Finance,3.9,(8.8k),NBFC,Pune +958 other locations
+55,Sutherland Global Services,3.4,(8.6k),BPO,Chennai +81 other locations
+56,Equitas Small Finance Bank,4.4,(8.5k),Banking,Chennai +472 other locations
+57,EXL Service,3.6,(8.4k),Analytics & KPO,Noida +63 other locations
+58,Cipla,4.1,(8.4k),Pharma,Mumbai +290 other locations
+59,Samsung,3.9,(8.3k),Consumer Electronics & Appliances,Noida +577 other locations
+60,Ericsson,4.0,(8.3k),Telecom,Noida +162 other locations
+61,Wells Fargo,3.7,(8.2k),Financial Services,Bangalore / Bengaluru +28 other locations
+62,Dr. Reddy's,4.0,(8.1k),Pharma,Hyderabad / Secunderabad +213 other locations
+63,Optum Global Solutions,4.0,(7.7k),IT Services & Consulting,Hyderabad / Secunderabad +68 other locations
+64,Delhivery,3.8,(7.6k),Logistics,Gurgaon / Gurugram +746 other locations
+65,ICICI Prudential Life Insurance,4.0,(7.6k),Insurance,Mumbai +504 other locations
+66,HGS,3.8,(7.5k),BPO,Bangalore / Bengaluru +121 other locations
+67,JPMorgan Chase & Co.,3.8,(7.5k),Financial Services,Bangalore / Bengaluru +55 other locations
+68,JSW Steel,3.9,(7.5k),Iron & Steel,Ballari +194 other locations
+69,Jana Small Finance Bank,3.8,(7.5k),Banking,Bangalore / Bengaluru +417 other locations
+70,Sun Pharmaceutical Industries,4.1,(7.4k),Pharma,Vadodara +263 other locations
+71,Amazon Development Centre India,3.8,(7.4k),Internet,Hyderabad / Secunderabad +146 other locations
+72,Hexaware Technologies,3.4,(7.4k),IT Services & Consulting,Chennai +66 other locations
+73,Lupin,4.1,(7.2k),Pharma,Pune +202 other locations
+74,L&T Construction,4.0,(7.2k),Engineering & Construction,Chennai +429 other locations
+75,Zydus Lifesciences,3.9,(7.2k),Pharma,Ahmedabad +175 other locations
+76,Hindustan Unilever,4.2,(7.1k),FMCG,Mumbai +529 other locations
+77,Ekart Logistics,3.9,(7.1k),Logistics,Bangalore / Bengaluru +737 other locations
+78,KPMG India,3.4,(7k),Management Consulting,Bangalore / Bengaluru +110 other locations
+79,ITC,3.9,(7k),FMCG,Bangalore / Bengaluru +374 other locations
+80,Ujjivan Small Finance Bank,4.0,(6.9k),Banking,Bangalore / Bengaluru +526 other locations
+81,Axis Max Life Insurance,4.0,(6.9k),Insurance,New Delhi +494 other locations
+82,Megha Engineering & Infrastructures,3.9,(6.7k),Engineering & Construction,Hyderabad / Secunderabad +404 other locations
+83,Tata Projects,4.2,(6.6k),Engineering & Construction,Mumbai +284 other locations
+84,Coforge,3.2,(6.4k),IT Services & Consulting,Noida +104 other locations
+85,FIS,3.8,(6.4k),FinTech,Pune +61 other locations
+86,Bajaj Life Insurance,3.9,(6.4k),Insurance,Pune +603 other locations
+87,L&T Technology Services,3.1,(6.3k),IT Services & Consulting,Bangalore / Bengaluru +93 other locations
+88,Cholamandalam Investment & Finance,3.8,(6.3k),Financial Services,Chennai +828 other locations
+89,IIFL Finance,4.0,(6.3k),NBFC,Mumbai +799 other locations
+90,Oracle,3.5,(6.2k),Software Product,Bangalore / Bengaluru +56 other locations
+91,Indian Army,4.7,(6.2k),Defence & Aerospace,New Delhi +362 other locations
+92,Omega Healthcare,3.8,(6.2k),BPO,Chennai +69 other locations
+93,Muthoot Finance,3.7,(6.2k),NBFC,Bangalore / Bengaluru +781 other locations
+94,JLL,4.1,(6.1k),Real Estate,Gurgaon / Gurugram +85 other locations
+95,HCL Group,3.5,(6.1k),IT Services & Consulting,Chennai +97 other locations
+96,eClerx,3.1,(6k),IT Services & Consulting,Pune +32 other locations
+97,Virtusa Consulting Services,3.7,(5.9k),IT Services & Consulting,Hyderabad / Secunderabad +55 other locations
+98,Piramal Finance,4.2,(5.9k),NBFC,Mumbai +419 other locations
+99,DMart,3.9,(5.9k),Retail,Mumbai +246 other locations
+100,HSBC Group,3.9,(5.8k),Financial Services,Bangalore / Bengaluru +63 other locations
+101,Udaan,3.9,(5.8k),Internet,Bangalore / Bengaluru +371 other locations
+102,Indiamart Intermesh,3.5,(5.8k),Internet,Noida +171 other locations
+103,SMFG India Credit,3.9,(5.7k),NBFC,Mumbai +590 other locations
+104,Aurobindo Pharma,4.0,(5.7k),Pharma,Hyderabad / Secunderabad +115 other locations
+105,CGI Group,4.0,(5.6k),IT Services & Consulting,Bangalore / Bengaluru +43 other locations
+106,Siemens,3.9,(5.6k),Industrial Automation,Bangalore / Bengaluru +153 other locations
+107,BigBasket,3.9,(5.6k),Internet,Bangalore / Bengaluru +139 other locations
+108,Manappuram Finance,3.9,(5.6k),NBFC,Bangalore / Bengaluru +645 other locations
+109,Access Healthcare,3.7,(5.6k),BPO,Chennai +63 other locations
+110,Shapoorji Pallonji Group,4.1,(5.6k),Engineering & Construction,Mumbai +188 other locations
+111,Firstsource Solutions,3.5,(5.6k),BPO,Bangalore / Bengaluru +73 other locations
+112,GlobalLogic,3.5,(5.6k),IT Services & Consulting,Hyderabad / Secunderabad +60 other locations
+113,ICICI Lombard General Insurance Company,3.5,(5.6k),Insurance,Mumbai +311 other locations
+114,Tata Capital,4.0,(5.6k),NBFC,Mumbai +434 other locations
+115,Standard Chartered,3.6,(5.6k),Banking,Chennai +68 other locations
+116,Mahindra Finance,3.9,(5.5k),NBFC,Mumbai +726 other locations
+117,Apollo Hospitals,4.1,(5.5k),Healthcare,Chennai +229 other locations
+118,Bosch Global Software Technologies,3.7,(5.5k),IT Services & Consulting,Bangalore / Bengaluru +47 other locations
+119,UST,3.7,(5.5k),IT Services & Consulting,Bangalore / Bengaluru +50 other locations
+120,PolicyBazaar,3.7,(5.5k),Internet,Gurgaon / Gurugram +148 other locations
+121,Ashok Leyland,4.0,(5.4k),Automobile,Chennai +253 other locations
+122,Citicorp,3.7,(5.4k),Financial Services,Pune +68 other locations
+123,Swiggy,3.7,(5.3k),Internet,Bangalore / Bengaluru +228 other locations
+124,Hero MotoCorp,4.1,(5.3k),Automobile,Gurgaon / Gurugram +364 other locations
+125,Cyient,3.6,(5.3k),IT Services & Consulting,Hyderabad / Secunderabad +48 other locations
+126,SBI Cards & Payment Services,3.7,(5.1k),Financial Services,Gurgaon / Gurugram +433 other locations
+127,Kalpataru Projects International,4.2,(5.1k),Engineering & Construction,Mumbai +319 other locations
+128,JustDial,3.5,(5.1k),Internet,Noida +227 other locations
+129,BNY,3.7,(5.1k),Financial Services,Pune +25 other locations
+130,IQVIA,3.7,(5k),Clinical Research,Bangalore / Bengaluru +62 other locations
+131,CBRE,4.1,(5k),Real Estate,Hyderabad / Secunderabad +91 other locations
+132,SBI Life Insurance Company,3.7,(5k),Insurance,Mumbai +651 other locations
+133,TVS Motor,3.9,(5k),Automobile,Hosur +349 other locations
+134,Nagarjuna Construction Company,4.0,(5k),Engineering & Construction,Hyderabad / Secunderabad +294 other locations
+135,NTT Data,3.8,(5k),IT Services & Consulting,Bangalore / Bengaluru +78 other locations
+136,Schneider Electric,4.1,(5k),Industrial Automation,Bangalore / Bengaluru +119 other locations
+137,Persistent Systems,3.6,(4.9k),IT Services & Consulting,Pune +42 other locations
+138,vivo,4.1,(4.9k),Consumer Electronics & Appliances,Noida +413 other locations
+139,State Bank of India,3.8,(4.9k),Banking,Mumbai +618 other locations
+140,Atos,3.8,(4.8k),IT Services & Consulting,Pune +49 other locations
+141,Ecom Express,4.0,(4.8k),Logistics,Gurgaon / Gurugram +775 other locations
+142,Eviden,3.6,(4.8k),IT Services & Consulting,Pune +39 other locations
+143,KEC International,4.0,(4.7k),Engineering & Construction,Mumbai +312 other locations
+144,Amdocs,3.6,(4.7k),Software Product,Pune +23 other locations
+145,Nagarro,3.9,(4.7k),IT Services & Consulting,Gurgaon / Gurugram +49 other locations
+146,JBM Group,3.9,(4.7k),Auto Components,Gurgaon / Gurugram +116 other locations
+147,Varun Beverages,4.0,(4.7k),Beverage,New Delhi +378 other locations
+148,Home Credit Finance,4.0,(4.6k),NBFC,Gurgaon / Gurugram +136 other locations
+149,Bosch,4.1,(4.6k),Auto Components,Bangalore / Bengaluru +127 other locations
+150,ITC Infotech,3.7,(4.5k),IT Services & Consulting,Bangalore / Bengaluru +66 other locations
+151,EY Global Delivery Services ( EY GDS),3.5,(4.5k),IT Services & Consulting,Bangalore / Bengaluru +56 other locations
+152,Hewlett Packard Enterprise,4.1,(4.5k),IT Services & Consulting,Bangalore / Bengaluru +103 other locations
+153,Mahindra Logistics,3.7,(4.5k),Logistics,Mumbai +233 other locations
+154,OPPO,3.9,(4.5k),Consumer Electronics & Appliances,Greater Noida +409 other locations
+155,L&T Finance,3.9,(4.5k),NBFC,Mumbai +627 other locations
+156,Aditya Birla Fashion and Retail,4.1,(4.5k),Fashion & Textile,Bangalore / Bengaluru +290 other locations
+157,Utkarsh Small Finance Bank,3.6,(4.5k),Banking,Varanasi +406 other locations
+158,Randstad,3.7,(4.5k),Recruitment,Hyderabad / Secunderabad +350 other locations
+159,Dell,3.8,(4.4k),Consumer Electronics & Appliances,Bangalore / Bengaluru +117 other locations
+160,CARS24,3.4,(4.4k),Internet,Gurgaon / Gurugram +173 other locations
+161,Havells,3.9,(4.4k),Electrical Equipment,Noida +258 other locations
+162,R1 RCM,3.8,(4.4k),BPO,New Delhi +47 other locations
+163,Intas Pharmaceuticals,4.1,(4.4k),Pharma,Ahmedabad +148 other locations
+164,Hyundai Motor India Limited,4.1,(4.4k),Automobile,Chennai +287 other locations
+165,Tata AIA Life Insurance,3.9,(4.4k),Insurance,Mumbai +440 other locations
+166,Deutsche Bank,3.8,(4.3k),Banking,Pune +42 other locations
+167,Hetero,3.9,(4.3k),Pharma,Hyderabad / Secunderabad +67 other locations
+168,Motilal Oswal Financial Services,3.7,(4.3k),Financial Services,Mumbai +167 other locations
+169,Team Lease,3.9,(4.2k),Recruitment,Bangalore / Bengaluru +392 other locations
+170,Berger Paints,3.7,(4.2k),Chemicals,Kolkata +352 other locations
+171,Lenskart,3.3,(4.2k),Internet,New Delhi +239 other locations
+172,Thermax Limited,4.2,(4.1k),Industrial Machinery,Pune +245 other locations
+173,Bajaj Auto,3.8,(4.1k),Automobile,Pune +317 other locations
+174,Aakash Educational Services,3.2,(4.1k),Education & Training,New Delhi +243 other locations
+175,Kogta Financial India Limited,4.7,(4.1k),NBFC,Jaipur +259 other locations
+176,Macleods Pharmaceuticals,3.7,(4.1k),Pharma,Mumbai +131 other locations
+177,LG Electronics,3.9,(4.1k),Consumer Electronics & Appliances,Pune +297 other locations
+178,Jubilant Foods Works,3.7,(4.1k),Hospitality,New Delhi +261 other locations
+179,VE Commercial Vehicles,3.9,(4k),Automobile,Indore +157 other locations
+180,Royal Enfield,4.2,(4k),Automobile,Chennai +375 other locations
+181,Jindal Steel Limited,3.9,(4k),Iron & Steel,Angul +172 other locations
+182,Tata Communications,3.9,(4k),Telecom,Pune +102 other locations
+183,John Deere,4.0,(4k),Industrial Machinery,Pune +155 other locations
+184,Hindalco Industries,4.2,(4k),Metals & Mining,Sambalpur +127 other locations
+185,DCB Bank,3.8,(4k),Banking,Mumbai +339 other locations
+186,HDFC Ergo General Insurance,3.9,(3.9k),Insurance,Mumbai +320 other locations
+187,State Street Corporation,3.5,(3.9k),Financial Services,Bangalore / Bengaluru +34 other locations
+188,RBL Bank,3.5,(3.9k),Banking,Mumbai +285 other locations
+189,Cummins,4.3,(3.9k),Industrial Machinery,Pune +113 other locations
+190,Oyo Rooms,3.1,(3.9k),Internet,Gurgaon / Gurugram +120 other locations
+191,Alembic Pharmaceuticals,3.9,(3.8k),Pharma,Vadodara +187 other locations
+192,Pidilite Industries,4.2,(3.8k),Chemicals,Mumbai +310 other locations
+193,Reliance Communications,4.0,(3.8k),Telecom,Mumbai +465 other locations
+194,Carelon Global Solutions,3.9,(3.8k),IT Services & Consulting,Bangalore / Bengaluru +21 other locations
+195,Bank of America,4.1,(3.8k),Banking,Gurgaon / Gurugram +35 other locations
+196,Publicis Sapient,3.4,(3.8k),IT Services & Consulting,Bangalore / Bengaluru +48 other locations
+197,Subros,3.8,(3.8k),Auto Components,Noida +87 other locations
+198,PVR INOX,3.9,(3.8k),Media & Entertainment,New Delhi +150 other locations
+199,XpressBees,4.2,(3.8k),Logistics,Pune +473 other locations
+200,American Express,4.1,(3.7k),Financial Services,Gurgaon / Gurugram +53 other locations
+201,Viatris,4.1,(3.7k),Pharma,Hyderabad / Secunderabad +81 other locations
+202,Automatic Data Processing (ADP),3.9,(3.7k),Software Product,Hyderabad / Secunderabad +40 other locations
+203,PNB MetLife,3.4,(3.7k),Insurance,New Delhi +421 other locations
+204,Sodexo,4.0,(3.7k),Facility Management Services,Mumbai +155 other locations
+205,Escorts Kubota Limited,4.1,(3.7k),Automobile,Faridabad +154 other locations
+206,Kyndryl,3.9,(3.7k),IT Services & Consulting,Bangalore / Bengaluru +36 other locations
+207,Aditya Birla Sun Life Insurance,4.0,(3.7k),Insurance,Mumbai +489 other locations
+208,Grasim Industries,4.0,(3.7k),Building Material,Bharuch +238 other locations
+209,Maersk,4.0,(3.6k),Logistics,Chennai +49 other locations
+210,Birlasoft,3.5,(3.6k),IT Services & Consulting,Pune +50 other locations
+211,Synechron,3.5,(3.6k),IT Services & Consulting,Pune +32 other locations
+212,Godrej & Boyce Manufacturing,3.9,(3.6k),Consumer Electronics & Appliances,Mumbai +165 other locations
+213,Glenmark Pharmaceuticals,3.8,(3.6k),Pharma,Mumbai +181 other locations
+214,Cogent E Services,3.2,(3.6k),BPO,Noida +55 other locations
+215,Dabur,3.9,(3.6k),FMCG,New Delhi +318 other locations
+216,JK Cement,4.0,(3.6k),Building Material,New Delhi +325 other locations
+217,Samvardhana Motherson Group,3.7,(3.6k),Auto Components,Noida +93 other locations
+218,Bharat Electronics,4.2,(3.6k),Electronics Manufacturing,Bangalore / Bengaluru +88 other locations
+219,Kotak Mahindara Life Insurance,3.5,(3.6k),Insurance,Mumbai +255 other locations
+220,KPIT Technologies,3.0,(3.6k),Software Product,Pune +44 other locations
+221,Abbott,4.1,(3.6k),Pharma,Mumbai +211 other locations
+222,Altruist Technologies,4.4,(3.5k),BPO,Bangalore / Bengaluru +44 other locations
+223,Aarti Industries,4.0,(3.5k),Agro Chemicals,Bharuch +58 other locations
+224,Ipca Laboratories,3.9,(3.5k),Pharma,Mumbai +160 other locations
+225,Reliance Projects & Property Management Services,4.0,(3.5k),IT Services & Consulting,Kolkata +615 other locations
+226,Indian Oil Corporation,4.3,(3.5k),Oil & Gas,New Delhi +308 other locations
+227,Alkem Laboratories,3.9,(3.5k),Pharma,Mumbai +196 other locations
+228,MRF Tyres,3.6,(3.5k),Auto Components,Chennai +192 other locations
+229,Reliance Digital,4.2,(3.5k),Retail,Mumbai +377 other locations
+230,Johnson Controls,3.5,(3.4k),Industrial Automation,Pune +57 other locations
+231,"NTT DATA, Inc.",3.9,(3.4k),IT Services & Consulting,Bangalore / Bengaluru +35 other locations
+232,IGT Solutions,3.2,(3.4k),BPO,New Delhi +47 other locations
+233,Honda Motorcycle & Scooter,4.1,(3.4k),Automobile,Gurgaon / Gurugram +296 other locations
+234,Vishal Mega Mart,3.7,(3.4k),Retail,New Delhi +376 other locations
+235,PhonePe,4.1,(3.4k),FinTech,Bangalore / Bengaluru +389 other locations
+236,UNO Minda,4.0,(3.4k),Auto Components,Pune +109 other locations
+237,Hindustan Coca Cola Beverages,4.0,(3.4k),Beverage,Bangalore / Bengaluru +254 other locations
+238,Ford Motor,4.2,(3.3k),Automobile,Chennai +130 other locations
+239,ArcelorMittal Nippon Steel,4.1,(3.3k),Iron & Steel,Surat +86 other locations
+240,UBS,3.9,(3.3k),Financial Services,Pune +19 other locations
+241,24/7 Customer,3.4,(3.3k),Software Product,Bangalore / Bengaluru +36 other locations
+242,DTDC Express,3.7,(3.3k),Logistics,New Delhi +268 other locations
+243,Reliance Nippon Life Insurance,3.4,(3.3k),Insurance,Mumbai +482 other locations
+244,Ceat Tyres,3.9,(3.3k),Auto Components,Nagpur +141 other locations
+245,RSPL Group,4.0,(3.3k),FMCG,Kanpur +255 other locations
+246,ABB,4.1,(3.3k),Industrial Machinery,Bangalore / Bengaluru +105 other locations
+247,HARMAN,3.8,(3.3k),Consumer Electronics & Appliances,Bangalore / Bengaluru +42 other locations
+248,Cloudnine Hospital,4.4,(3.3k),Healthcare,Bangalore / Bengaluru +46 other locations
+249,Indian Air Force,4.5,(3.2k),Defence & Aerospace,New Delhi +135 other locations
+250,Barclays,3.7,(3.2k),Banking,Pune +36 other locations
+251,NatWest Group,4.0,(3.2k),Banking,Gurgaon / Gurugram +29 other locations
+252,AGS Health,4.0,(3.2k),Analytics & KPO,Chennai +58 other locations
+253,Blinkit,3.7,(3.2k),Internet,Gurgaon / Gurugram +142 other locations
+254,InterGlobe Aviation,3.5,(3.2k),Aviation,New Delhi +103 other locations
+255,TVS Credit Services Ltd,4.2,(3.2k),NBFC,Chennai +423 other locations
+256,Conduent,3.4,(3.2k),BPO,Bangalore / Bengaluru +35 other locations
+257,Alstom Transportation,3.7,(3.2k),Engineering & Construction,Bangalore / Bengaluru +80 other locations
+258,Marpu Foundation,4.9,(3.2k),Non-Profit,Hyderabad / Secunderabad +62 other locations
+259,GeBBS Healthcare Solutions,3.7,(3.2k),BPO,Mumbai +26 other locations
+260,Tata Technologies,3.5,(3.2k),Engineering & Construction,Pune +55 other locations
+261,Croma,3.8,(3.2k),Retail,Mumbai +189 other locations
+262,Tata AIG,4.0,(3.1k),Insurance,Mumbai +260 other locations
+263,Max Healthcare,3.9,(3.1k),Healthcare,New Delhi +78 other locations
+264,UPL,4.1,(3.1k),Agro Chemicals,Ankleshwar +185 other locations
+265,PepsiCo,4.0,(3.1k),Food Processing,Hyderabad / Secunderabad +275 other locations
+266,Amazon Transportation Services,4.2,(3.1k),Logistics,Hyderabad / Secunderabad +227 other locations
+267,Titan Company,4.2,(3.1k),Retail,Bangalore / Bengaluru +183 other locations
+268,Bajaj General Insurance Limited,3.8,(3.1k),Insurance,Pune +273 other locations
+269,Dilip Buildcon,3.9,(3.1k),Engineering & Construction,Bhopal +226 other locations
+270,Walmart,3.5,(3.1k),Retail,Bangalore / Bengaluru +93 other locations
+271,Mankind Pharma,3.8,(3.1k),Pharma,New Delhi +247 other locations
+272,Future Group,4.2,(3.1k),Retail,Mumbai +207 other locations
+273,Varroc Group,3.6,(3.1k),Auto Components,Pune +61 other locations
+274,S&P Global,4.0,(3k),Analytics & KPO,Hyderabad / Secunderabad +47 other locations
+275,MSN Laboratories,3.6,(3k),Pharma,Hyderabad / Secunderabad +104 other locations
+276,Afcons Infrastructure,4.2,(3k),Engineering & Construction,Mumbai +121 other locations
+277,Jindal Stainless,4.2,(3k),Iron & Steel,Jajpur +76 other locations
+278,Societe Generale Global Solution Centre,3.6,(3k),IT Services & Consulting,Bangalore / Bengaluru +24 other locations
+279,Torrent Pharmaceuticals,4.0,(3k),Pharma,Ahmedabad +128 other locations
+280,Quest Global,3.5,(3k),IT Services & Consulting,Bangalore / Bengaluru +47 other locations
+281,CMS IT Services,3.1,(3k),IT Services & Consulting,Mumbai +152 other locations
+282,Square Yards,3.6,(2.9k),Internet,Gurgaon / Gurugram +51 other locations
+283,ACC,3.9,(2.9k),Building Material,Mumbai +272 other locations
+284,I Process Services,3.8,(2.9k),Recruitment,Mumbai +404 other locations
+285,HDFC Sales,3.9,(2.9k),Financial Services,Mumbai +345 other locations
+286,IDFC FIRST Bharat,4.2,(2.9k),Financial Services,Chennai +420 other locations
+287,Zensar Technologies,3.7,(2.9k),IT Services & Consulting,Pune +28 other locations
+288,Shoppers Stop,4.0,(2.9k),Retail,Mumbai +83 other locations
+289,DS Group,4.1,(2.9k),FMCG,Noida +280 other locations
+290,Suzlon Group,4.0,(2.9k),Power,Pune +142 other locations
+291,Niva Bupa Health Insurance Company,3.9,(2.9k),Insurance,New Delhi +292 other locations
+292,ESAF Small Finance Bank,3.6,(2.9k),Banking,Thrissur +436 other locations
+293,Fujitsu,3.8,(2.9k),IT Services & Consulting,Pune +40 other locations
+294,Tata Elxsi,3.5,(2.9k),IT Services & Consulting,Bangalore / Bengaluru +30 other locations
+295,Eternal Limited,3.6,(2.8k),Internet,Gurgaon / Gurugram +218 other locations
+296,Apollo Tyres,4.0,(2.8k),Auto Components,Chennai +181 other locations
+297,Nokia,4.0,(2.8k),Telecom,Bangalore / Bengaluru +166 other locations
+298,VVDN Technologies,3.6,(2.8k),IT Services & Consulting,Gurgaon / Gurugram +49 other locations
+299,Ola Electric Mobility,3.3,(2.8k),Automobile,Bangalore / Bengaluru +415 other locations
+300,Indus Towers,3.6,(2.8k),Telecom,Gurgaon / Gurugram +237 other locations
+301,Sagility,3.9,(2.8k),BPO,Bangalore / Bengaluru +27 other locations
+302,Yazaki,3.9,(2.8k),Auto Components,Pune +93 other locations
+303,IKS Health,3.5,(2.8k),Healthcare,Mumbai +31 other locations
+304,UnitedHealth,4.0,(2.8k),Healthcare,Hyderabad / Secunderabad +17 other locations
+305,Fiserv,2.9,(2.8k),FinTech,Pune +32 other locations
+306,Bharat Financial Inclusion,3.7,(2.8k),Financial Services,Hyderabad / Secunderabad +488 other locations
+307,Landmark Group,3.8,(2.7k),Retail,Bangalore / Bengaluru +172 other locations
+308,Shree Cement,3.8,(2.7k),Building Material,Beawar +255 other locations
+309,Britannia,4.0,(2.7k),FMCG,Pune +296 other locations
+310,SRF,4.1,(2.7k),Chemicals,Bharuch +67 other locations
+311,Blue Dart Express Ltd,3.9,(2.7k),Logistics,Mumbai +278 other locations
+312,Whitehat jr,3.3,(2.7k),EdTech,Mumbai +49 other locations
+313,Kansai Nerolac Paints,3.8,(2.7k),Chemicals,Mumbai +252 other locations
+314,Exide Industries,3.4,(2.7k),Auto Components,Kolkata +198 other locations
+315,Shell,3.9,(2.7k),Oil & Gas,Bangalore / Bengaluru +90 other locations
+316,Flex,3.9,(2.7k),Electronics Manufacturing,Chennai +46 other locations
+317,Capita,3.5,(2.7k),BPO,Pune +32 other locations
+318,Dalmia Bharat Cement,3.9,(2.7k),Building Material,Guwahati +248 other locations
+319,ElasticRun,3.6,(2.6k),Logistics,Pune +390 other locations
+320,Micro Labs,3.6,(2.6k),Pharma,Bangalore / Bengaluru +150 other locations
+321,Nestlé,3.8,(2.6k),FMCG,Gurgaon / Gurugram +278 other locations
+322,TVS Supply Chain Solutions,3.8,(2.6k),Logistics,Chennai +152 other locations
+323,Zepto,3.5,(2.6k),Internet,Bangalore / Bengaluru +100 other locations
+324,KFintech,3.4,(2.6k),Financial Services,Hyderabad / Secunderabad +113 other locations
+325,KPMG Global Services,3.5,(2.6k),Management Consulting,Bangalore / Bengaluru +37 other locations
+326,G4S,4.0,(2.6k),Law Enforcement & Security,Gurgaon / Gurugram +162 other locations
+327,ZS,3.1,(2.6k),Management Consulting,Pune +16 other locations
+328,Star Health & Allied Insurance,3.5,(2.6k),Insurance,Chennai +325 other locations
+329,Voltas,4.0,(2.6k),Consumer Electronics & Appliances,Mumbai +204 other locations
+330,BlackBuck,3.7,(2.6k),Internet,Bangalore / Bengaluru +365 other locations
+331,Sahrudaya Healthcare (Medicover Hospitals),4.4,(2.6k),Healthcare,Hyderabad / Secunderabad +45 other locations
+332,Sonalika Tractors,3.6,(2.6k),Automobile,Hoshiarpur +191 other locations
+333,Ajanta Pharma,3.9,(2.6k),Pharma,Mumbai +118 other locations
+334,Blue Star,4.1,(2.6k),Consumer Electronics & Appliances,Mumbai +147 other locations
+335,"Maruti Suzuki India Limited, Hansalpur",4.2,(2.6k),Automobile,Ahmedabad +119 other locations
+336,Care Health Insurance,3.5,(2.5k),Insurance,Gurgaon / Gurugram +242 other locations
+337,Domino's Pizza,3.9,(2.5k),Hospitality,New Delhi +245 other locations
+338,ACT Fibernet,3.9,(2.5k),Telecom,Hyderabad / Secunderabad +56 other locations
+339,GATI-KWE,3.9,(2.5k),Logistics,Hyderabad / Secunderabad +162 other locations
+340,Fortis Healthcare,4.0,(2.5k),Healthcare,New Delhi +69 other locations
+341,NoBroker,3.0,(2.5k),Internet,Bangalore / Bengaluru +49 other locations
+342,Tata Electronics,3.9,(2.5k),Semiconductors,Hosur +48 other locations
+343,Gallagher,3.7,(2.5k),Insurance,Bangalore / Bengaluru +28 other locations
+344,Bajaj Electricals,3.9,(2.5k),Consumer Electronics & Appliances,Mumbai +233 other locations
+345,Exl India,3.5,(2.5k),Logistics,New Delhi +43 other locations
+346,Sterlite Technologies,3.8,(2.5k),Hardware & Networking,Aurangabad +101 other locations
+347,Adani Power,3.7,(2.5k),Power,Mundra +127 other locations
+348,Movate,3.1,(2.5k),IT Services & Consulting,Chennai +38 other locations
+349,Sammaan Capital Limited,3.8,(2.5k),NBFC,Gurgaon / Gurugram +201 other locations
+350,Alldigi Tech,3.9,(2.5k),BPO,Chennai +36 other locations
+351,Foundever,3.4,(2.5k),BPO,Hyderabad / Secunderabad +23 other locations
+352,DBS Bank,3.7,(2.5k),Banking,Hyderabad / Secunderabad +175 other locations
+353,V-Mart,4.1,(2.5k),Retail,Gurgaon / Gurugram +284 other locations
+354,Himalaya Wellness,4.0,(2.5k),Pharma,Bangalore / Bengaluru +236 other locations
+355,Tractors and Farm Equipment,3.9,(2.5k),Industrial Machinery,Chennai +191 other locations
+356,BT Group,3.8,(2.5k),Telecom,Gurgaon / Gurugram +23 other locations
+357,Tata Advanced Systems,3.7,(2.4k),Defence & Aerospace,Bangalore / Bengaluru +55 other locations
+358,Parle Agro,4.0,(2.4k),Beverage,Mumbai +255 other locations
+359,Patanjali Ayurved,3.9,(2.4k),FMCG,Haridwar +300 other locations
+360,JCB,3.9,(2.4k),Industrial Machinery,Pune +113 other locations
+361,Statestreet HCL Services,3.4,(2.4k),BPO,Chennai +18 other locations
+362,Paras Hospital,4.1,(2.4k),Healthcare,Patna +62 other locations
+363,IntouchCX,2.7,(2.4k),BPO,Hyderabad / Secunderabad +22 other locations
+364,McDonald's,3.9,(2.4k),Hospitality,New Delhi +147 other locations
+365,Foxconn,3.9,(2.4k),Electronics Manufacturing,Chennai +59 other locations
+366,Laurus Labs,4.3,(2.4k),Pharma,Visakhapatnam +33 other locations
+367,Physicswallah,3.6,(2.4k),EdTech,Noida +121 other locations
+368,ICICI Securities,3.9,(2.4k),Financial Services,Mumbai +148 other locations
+369,Mahindra Holidays & Resorts,3.5,(2.4k),Hospitality,Mumbai +112 other locations
+370,Emcure Pharmaceuticals,3.7,(2.4k),Pharma,Pune +113 other locations
+371,Biocon Limited,4.0,(2.4k),Biotechnology,Bangalore / Bengaluru +66 other locations
+372,Mahindra Rural Housing Finance,4.0,(2.4k),NBFC,Mumbai +460 other locations
+373,Planet Spark,3.9,(2.4k),EdTech,Gurgaon / Gurugram +62 other locations
+374,Photon Interactive,4.1,(2.4k),IT Services & Consulting,Chennai +18 other locations
+375,Datamatics Global Services,3.3,(2.4k),IT Services & Consulting,Mumbai +36 other locations
+376,Canara HSBC Life Insurance,3.6,(2.4k),Insurance,Gurgaon / Gurugram +308 other locations
+377,Intellect Design Arena,3.6,(2.4k),Software Product,Chennai +40 other locations
+378,Axis Direct,3.6,(2.4k),Financial Services,Mumbai +269 other locations
+379,Taj Hotels Resorts and Palaces,4.2,(2.4k),Hospitality,Mumbai +109 other locations
+380,Aditya Birla Capital,3.8,(2.4k),NBFC,Mumbai +286 other locations
+381,Hero FinCorp,3.9,(2.3k),NBFC,New Delhi +390 other locations
+382,Capgemini Engineering,3.4,(2.3k),IT Services & Consulting,Bangalore / Bengaluru +27 other locations
+383,3i Infotech,3.4,(2.3k),IT Services & Consulting,Mumbai +127 other locations
+384,Cholamandalam MS General Insurance,3.7,(2.3k),Insurance,Chennai +384 other locations
+385,Info Edge,4.0,(2.3k),Internet,Noida +69 other locations
+386,Cadila Pharmaceuticals,3.3,(2.3k),Pharma,Ahmedabad +134 other locations
+387,KocharTech,3.7,(2.3k),IT Services & Consulting,Kolkata +26 other locations
+388,Syngene International,3.9,(2.3k),Clinical Research,Bangalore / Bengaluru +21 other locations
+389,Aditya Birla Group,4.1,(2.3k),Metals & Mining,Mumbai +262 other locations
+390,Adani Group,3.8,(2.3k),Power,Ahmedabad +186 other locations
+391,Cybage,3.8,(2.3k),IT Services & Consulting,Pune +15 other locations
+392,Delhi Public School,3.8,(2.3k),Education & Training,New Delhi +271 other locations
+393,Bureau Veritas,3.8,(2.3k),Other,Mumbai +143 other locations
+394,Xoriant,4.1,(2.3k),IT Services & Consulting,Pune +23 other locations
+395,Lifestyle,4.3,(2.3k),Retail,Bangalore / Bengaluru +128 other locations
+396,Akums Drugs & Pharmaceuticals Limited,4.2,(2.3k),Pharma,Haridwar +37 other locations
+397,Aavas Financiers,3.9,(2.3k),NBFC,Jaipur +290 other locations
+398,Eureka Forbes,3.6,(2.3k),Consumer Electronics & Appliances,Mumbai +184 other locations
+399,GVK Emergency Management and Research Institute,3.6,(2.3k),Non-Profit,Lucknow +211 other locations
+400,RMSI,3.6,(2.3k),IT Services & Consulting,Hyderabad / Secunderabad +24 other locations
+401,Straive,3.3,(2.3k),IT Services & Consulting,Chennai +31 other locations
+402,Sopra Steria,3.9,(2.3k),IT Services & Consulting,Noida +20 other locations
+403,Kia India,3.9,(2.3k),Automobile,Anantapur +184 other locations
+404,Sobha,3.8,(2.2k),Real Estate,Bangalore / Bengaluru +37 other locations
+405,Unacademy,2.9,(2.2k),EdTech,Bangalore / Bengaluru +72 other locations
+406,CorroHealth infotech,3.7,(2.2k),Analytics & KPO,Hyderabad / Secunderabad +31 other locations
+407,Radisson Hotels,4.0,(2.2k),Hospitality,New Delhi +125 other locations
+408,Apollo Pharmacy,3.7,(2.2k),Pharma,Hyderabad / Secunderabad +279 other locations
+409,Myntra,3.9,(2.2k),Internet,Bangalore / Bengaluru +104 other locations
+410,TaskUs,3.1,(2.2k),BPO,Indore +34 other locations
+411,Lava International,3.9,(2.2k),Consumer Electronics & Appliances,Noida +222 other locations
+412,Team Computers,3.6,(2.2k),IT Services & Consulting,New Delhi +101 other locations
+413,Endurance Technologies,3.9,(2.2k),Auto Components,Aurangabad +47 other locations
+414,Panasonic Life Solutions India,3.9,(2.2k),Consumer Electronics & Appliances,Haridwar +168 other locations
+415,TCE,3.8,(2.2k),Engineering & Construction,Mumbai +131 other locations
+416,SBI Securities,3.6,(2.2k),Financial Services,Mumbai +315 other locations
+417,Lodha,4.1,(2.2k),Real Estate,Mumbai +30 other locations
+418,Whirlpool,4.0,(2.2k),Consumer Electronics & Appliances,Pune +174 other locations
+419,Star Union Dai-ichi Life Insurance,3.8,(2.2k),Insurance,Mumbai +315 other locations
+420,Indian Railways,4.2,(2.2k),Railways,Kolkata +247 other locations
+421,GlaxoSmithKline Pharmaceuticals,4.0,(2.2k),Pharma,Bangalore / Bengaluru +215 other locations
+422,Adani Wilmar,4.0,(2.2k),FMCG,Ahmedabad +198 other locations
+423,Nokia Networks,4.1,(2.2k),Hardware & Networking,Chennai +87 other locations
+424,Cisco,4.1,(2.2k),Hardware & Networking,Bangalore / Bengaluru +46 other locations
+425,Renault Nissan Technology & Business Centre India,3.8,(2.2k),IT Services & Consulting,Chennai +18 other locations
+426,Bharti AXA Life Insurance,3.6,(2.1k),Insurance,Mumbai +242 other locations
+427,SBI General Insurance,3.5,(2.1k),Insurance,Mumbai +284 other locations
+428,Huawei Technologies,4.0,(2.1k),Telecom,Bangalore / Bengaluru +105 other locations
+429,Shahi Exports,3.9,(2.1k),Fashion & Textile,Bangalore / Bengaluru +71 other locations
+430,Meesho,3.7,(2.1k),Internet,Bangalore / Bengaluru +132 other locations
+431,Coromandel International,4.1,(2.1k),Agro Chemicals,Visakhapatnam +180 other locations
+432,Daikin Airconditioning India Pvt. Ltd.,4.1,(2.1k),Consumer Electronics & Appliances,Neemrana +107 other locations
+433,Ambuja Cements,3.8,(2.1k),Building Material,Mumbai +252 other locations
+434,ValueLabs,3.5,(2.1k),IT Services & Consulting,Hyderabad / Secunderabad +20 other locations
+435,Sify Technologies,3.7,(2.1k),IT Services & Consulting,Chennai +131 other locations
+436,Bank of Baroda,3.5,(2.1k),Banking,Mumbai +295 other locations
+437,Allstate,3.6,(2.1k),Insurance,Pune +16 other locations
+438,Simplex Infrastructures,3.4,(2.1k),Engineering & Construction,Kolkata +139 other locations
+439,BNP Paribas,3.7,(2.1k),Banking,Mumbai +27 other locations
+440,Microsoft Corporation,3.7,(2.1k),Software Product,Bangalore / Bengaluru +47 other locations
+441,Ola Cabs,3.3,(2.1k),Internet,Bangalore / Bengaluru +111 other locations
+442,Life Insurance Corporation of India,4.4,(2.1k),Insurance,New Delhi +469 other locations
+443,BHEL,4.2,(2.1k),Electrical Equipment,Bangalore / Bengaluru +128 other locations
+444,Cargill,4.0,(2.1k),Food Processing,Bangalore / Bengaluru +118 other locations
+445,Spark Minda,3.8,(2.1k),Auto Components,Pune +74 other locations
+446,Pfizer,3.9,(2.1k),Pharma,Visakhapatnam +129 other locations
+447,Force Motors,3.7,(2.1k),Automobile,Pune +107 other locations
+448,CAMS,3.6,(2.1k),Financial Services,Chennai +107 other locations
+449,Generali Central Life Insurance,3.5,(2.1k),Insurance,Mumbai +197 other locations
+450,Power Mech Projects,3.8,(2.1k),Engineering & Construction,Hyderabad / Secunderabad +149 other locations
+451,upGrad,3.4,(2.1k),EdTech,Bangalore / Bengaluru +48 other locations
+452,Newgen Software Technologies,3.9,(2.1k),IT Services & Consulting,Noida +32 other locations
+453,FirstCry,3.6,(2.1k),Retail,Pune +209 other locations
+454,Raymond Lifestyle Limited,4.1,(2.1k),Fashion & Textile,Mumbai +147 other locations
+455,Bharat Petroleum,4.2,(2k),Oil & Gas,Mumbai +259 other locations
+456,Mercedes-Benz Research and Development India,3.7,(2k),IT Services & Consulting,Bangalore / Bengaluru +51 other locations
+457,Poonawalla Fincorp,3.5,(2k),NBFC,Pune +260 other locations
+458,Reliance Trends,4.1,(2k),Retail,Bangalore / Bengaluru +390 other locations
+459,Renault-Nissan,4.1,(2k),Automobile,Chennai +86 other locations
+460,Extramarks Education,3.4,(2k),EdTech,Noida +110 other locations
+461,Nuvoco Vistas,4.1,(2k),Building Material,Kolkata +194 other locations
+462,Saint-Gobain,3.9,(2k),Building Material,Mumbai +101 other locations
+463,Brakes India,3.9,(2k),Auto Components,Chennai +98 other locations
+464,GAO Tek,4.4,(2k),Electrical Equipment,New York +39 other locations
+465,ITC Hotels,4.1,(2k),Hospitality,New Delhi +94 other locations
+466,Kotak Securities,3.5,(2k),Financial Services,Mumbai +138 other locations
+467,Henry Harvin Education,3.6,(2k),EdTech,Noida +33 other locations
+468,Ninjacart,3.8,(2k),Internet,Bangalore / Bengaluru +114 other locations
+469,Jio Platforms,3.3,(2k),IT Services & Consulting,Mumbai +101 other locations
+470,Delphi TVS,3.9,(2k),Auto Components,Chennai +58 other locations
+471,State Street Syntel,3.7,(2k),Financial Services,Mumbai +21 other locations
+472,Reliance General Insurance,3.6,(2k),Insurance,Mumbai +193 other locations
+473,JK Tyre,3.6,(2k),Auto Components,Chennai +141 other locations
+474,CitiusTech,3.2,(2k),IT Services & Consulting,Mumbai +16 other locations
+475,Biological E,4.2,(2k),Pharma,Hyderabad / Secunderabad +71 other locations
+476,SGS,3.8,(2k),Other,Mumbai +145 other locations
+477,Infinite Computer Solutions,3.3,(2k),IT Services & Consulting,Bangalore / Bengaluru +36 other locations
+478,Senco Gold,4.4,(2k),Jewellery,Kolkata +77 other locations
+479,Novartis,4.1,(2k),Pharma,Hyderabad / Secunderabad +75 other locations
+480,Novartis,4.1,(2k),Pharma,Hyderabad / Secunderabad +75 other locations
+481,YASH Technologies,3.7,(2k),IT Services & Consulting,Hyderabad / Secunderabad +29 other locations
+482,HSBC Electronic Data Processing,4.1,(2k),IT Services & Consulting,Bangalore / Bengaluru +19 other locations
+483,SAP,4.1,(1.9k),Software Product,Bangalore / Bengaluru +53 other locations
+484,EPAM Systems,3.7,(1.9k),IT Services & Consulting,Hyderabad / Secunderabad +35 other locations
+485,AECOM,4.2,(1.9k),Engineering & Construction,Gurgaon / Gurugram +121 other locations
+486,IDBI Bank,3.4,(1.9k),Banking,Mumbai +327 other locations
+487,L&T Energy Hydrocarbon,3.8,(1.9k),Engineering & Construction,Vadodara +87 other locations
+488,Narayana Health,3.9,(1.9k),Healthcare,Bangalore / Bengaluru +64 other locations
+489,Manipal Hospitals,4.1,(1.9k),Healthcare,Bangalore / Bengaluru +66 other locations
+490,Paisabazaar.com,3.4,(1.9k),Internet,Gurgaon / Gurugram +36 other locations
+491,Honeywell Automation,3.7,(1.9k),Industrial Automation,Pune +77 other locations
+492,R.R. Donnelley,3.7,(1.9k),Marketing & Advertising,Chennai +26 other locations
+493,K12 Techno Services,3.6,(1.9k),EdTech,Bangalore / Bengaluru +41 other locations
+494,Uflex,3.8,(1.9k),Packaging,Noida +47 other locations
+495,Aditya Birla Health Insurance Co,3.7,(1.9k),Insurance,Mumbai +249 other locations
+496,Dr Lal PathLabs,4.2,(1.9k),Healthcare,New Delhi +201 other locations
+497,Parle Products,3.9,(1.9k),FMCG,Mumbai +239 other locations
+498,Philips,3.8,(1.9k),Medical Equipment,Bangalore / Bengaluru +94 other locations
+499,Tekwissen,4.9,(1.9k),IT Services & Consulting,Visakhapatnam +5 other locations
+500,Gabriel India Limited,4.1,(1.9k),Auto Components,Pune +51 other locations
+501,Microland,3.5,(1.9k),IT Services & Consulting,Bangalore / Bengaluru +46 other locations
+502,Motherson Automotive Technologies and Engineering,3.8,(1.9k),Auto Components,Chennai +67 other locations
+503,Google,4.4,(1.9k),Software Product,Bangalore / Bengaluru +84 other locations
+504,V-Guard Industries,4.3,(1.9k),Consumer Electronics & Appliances,Kochi +168 other locations
+505,NCR Corporation,3.6,(1.9k),IT Services & Consulting,Hyderabad / Secunderabad +89 other locations
+506,Crisil,3.5,(1.9k),Analytics & KPO,Mumbai +81 other locations
+507,Shadowfax Technologies,3.5,(1.9k),Logistics,Bangalore / Bengaluru +238 other locations
+508,Globiva,3.0,(1.9k),BPO,Gurgaon / Gurugram +27 other locations
+509,Spinny,3.7,(1.9k),Internet,Gurgaon / Gurugram +62 other locations
+510,Haier Appliances India,3.9,(1.9k),Consumer Electronics & Appliances,Pune +153 other locations
+511,Lucas-TVS,3.9,(1.9k),Auto Components,Chennai +75 other locations
+512,CMS Infosystems,3.5,(1.9k),Software Product,Mumbai +214 other locations
+513,Trent,3.8,(1.9k),Retail,Mumbai +142 other locations
+514,CNH (Case New Holland),3.7,(1.9k),Industrial Machinery,Gurgaon / Gurugram +136 other locations
+515,Safexpress,3.9,(1.9k),Logistics,New Delhi +156 other locations
+516,G R Infraprojects,4.1,(1.9k),Engineering & Construction,Gurgaon / Gurugram +155 other locations
+517,Angel One,3.6,(1.9k),FinTech,Mumbai +133 other locations
+518,Adecco Group,3.8,(1.9k),Recruitment,Bangalore / Bengaluru +175 other locations
+519,DHL Supply Chain,4.2,(1.9k),Logistics,Mumbai +102 other locations
+520,NTPC,4.2,(1.8k),Power,New Delhi +123 other locations
+521,Tata Power,3.9,(1.8k),Power,Mumbai +150 other locations
+522,HTC Global Services,3.4,(1.8k),IT Services & Consulting,Chennai +32 other locations
+523,Thomson Reuters,3.8,(1.8k),Software Product,Bangalore / Bengaluru +26 other locations
+524,Aadhar Housing Finance,4.0,(1.8k),NBFC,Mumbai +320 other locations
+525,Aye Finance,4.1,(1.8k),NBFC,Gurgaon / Gurugram +354 other locations
+526,Iris Software,3.8,(1.8k),IT Services & Consulting,Noida +24 other locations
+527,Infinx,3.7,(1.8k),Software Product,Hyderabad / Secunderabad +36 other locations
+528,Trident Group,3.3,(1.8k),Fashion & Textile,Barnala +59 other locations
+529,Hindustan Aeronautics,4.3,(1.8k),Defence & Aerospace,Bangalore / Bengaluru +63 other locations
+530,TVS Sundram Fasteners,3.6,(1.8k),Auto Components,Chennai +66 other locations
+531,KENT RO Systems,3.8,(1.8k),Consumer Electronics & Appliances,Noida +150 other locations
+532,Torrent Power,3.7,(1.8k),Power,Ahmedabad +60 other locations
+533,ICICI Home Finance,3.7,(1.8k),Financial Services,Mumbai +216 other locations
+534,Aragen Life Sciences,3.9,(1.8k),Clinical Research,Hyderabad / Secunderabad +31 other locations
+535,PI Industries,3.8,(1.8k),Agro Chemicals,Vadodara +104 other locations
+536,Honda Cars,4.3,(1.8k),Automobile,Bhiwadi +117 other locations
+537,Jindal Saw,4.0,(1.8k),Iron & Steel,Mundra +77 other locations
+538,Medi Assist India,3.5,(1.8k),Insurance,Bangalore / Bengaluru +65 other locations
+539,NeoSOFT,3.4,(1.8k),IT Services & Consulting,Mumbai +24 other locations
+540,Fusion CX,3.3,(1.8k),BPO,Kolkata +55 other locations
+541,Polycab Wires,3.9,(1.8k),Electrical Equipment,Vadodara +167 other locations
+542,AXA Business Services,3.9,(1.8k),IT Services & Consulting,Pune +11 other locations
+543,Sterling & Wilson,4.0,(1.8k),Engineering & Construction,Mumbai +126 other locations
+544,CSB Bank,3.2,(1.8k),Banking,Mumbai +231 other locations
+545,Stellar Migration,1.3,(1.8k),Dubai +7 other locations,
+546,AkzoNobel,4.1,(1.8k),Chemicals,Pune +159 other locations
+547,Innovsource Services,3.9,(1.8k),Recruitment,Mumbai +245 other locations
+548,Dhani Loans and Services,3.9,(1.8k),NBFC,Gurgaon / Gurugram +188 other locations
+549,Capri Global Capital,3.5,(1.8k),NBFC,New Delhi +325 other locations
+550,SS&C TECHNOLOGIES,3.3,(1.8k),IT Services & Consulting,Mumbai +31 other locations
+551,Infra.Market,4.0,(1.8k),Building Material,Mumbai +127 other locations
+552,Future Retail,4.4,(1.7k),Retail,Mumbai +198 other locations
+553,Cafe Coffee Day,3.7,(1.7k),Hospitality,Bangalore / Bengaluru +103 other locations
+554,TELUS Digital,3.6,(1.7k),IT Services & Consulting,Noida +25 other locations
+555,MetLife,4.1,(1.7k),Insurance,Noida +43 other locations
+556,DIVI'S Laboratories,3.6,(1.7k),Pharma,Visakhapatnam +36 other locations
+557,Kalyan Jewellers,4.4,(1.7k),Jewellery,Thrissur +153 other locations
+558,Tata Communications Transformation Services,3.8,(1.7k),Telecom,Pune +95 other locations
+559,Verizon,3.6,(1.7k),Telecom,Hyderabad / Secunderabad +10 other locations
+560,USHA International,4.1,(1.7k),Consumer Electronics & Appliances,Gurgaon / Gurugram +146 other locations
+561,USV,4.0,(1.7k),Pharma,Mumbai +106 other locations
+562,Reckitt Benckiser,4.0,(1.7k),FMCG,Gurgaon / Gurugram +135 other locations
+563,BT Business,3.9,(1.7k),Telecom,Gurgaon / Gurugram +12 other locations
+564,Haldiram Foods International Limited,3.8,(1.7k),FMCG,Nagpur +160 other locations
+565,Vedantu,3.3,(1.7k),EdTech,Bangalore / Bengaluru +71 other locations
+566,Hindustan Petroleum,4.2,(1.7k),Oil & Gas,Mumbai +252 other locations
+567,Godrej Properties,3.6,(1.7k),Real Estate,Mumbai +34 other locations
+568,Isgec Heavy Engineering,3.8,(1.7k),Engineering & Construction,Noida +89 other locations
+569,NEC,4.1,(1.7k),IT Services & Consulting,Noida +55 other locations
+570,HDFC Securities,3.4,(1.7k),Financial Services,Mumbai +183 other locations
+571,Security and Intelligence Services (India),4.0,(1.7k),Law Enforcement & Security,New Delhi +192 other locations
+572,Pine Labs,3.3,(1.7k),FinTech,Noida +117 other locations
+573,Indian Navy,4.6,(1.7k),Defence & Aerospace,Mumbai +75 other locations
+574,Bata,3.5,(1.7k),Fashion & Textile,Gurgaon / Gurugram +144 other locations
+575,Metro Cash & Carry,4.0,(1.7k),Retail,Bangalore / Bengaluru +88 other locations
+576,Exela Technologies,3.3,(1.7k),BPO,Chennai +26 other locations
+577,First American Corporation,3.5,(1.7k),Insurance,Bangalore / Bengaluru +21 other locations
+578,Digit Insurance,3.8,(1.7k),Insurance,Bangalore / Bengaluru +84 other locations
+579,Air India,3.4,(1.7k),Aviation,New Delhi +64 other locations
+580,Mother Dairy Fruit & Vegetable,4.0,(1.7k),Food Processing,New Delhi +127 other locations
+581,American Broadcasting Company,4.0,(1.7k),Bangalore / Bengaluru +107 other locations,
+582,Cavinkare,4.0,(1.7k),FMCG,Chennai +170 other locations
+583,LivSpace,3.4,(1.7k),Architecture & Interior Design,Bangalore / Bengaluru +52 other locations
+584,Sysnet Global Technologies,3.7,(1.7k),IT Services & Consulting,New Delhi +151 other locations
+585,NTT DATA Business Solutions,3.9,(1.6k),IT Services & Consulting,Bangalore / Bengaluru +32 other locations
+586,FactSet,3.8,(1.6k),Analytics & KPO,Hyderabad / Secunderabad +17 other locations
+587,Provana,4.0,(1.6k),BPO,Noida +11 other locations
+588,Adani Green Energy,3.9,(1.6k),Power,Ahmedabad +113 other locations
+589,Yamaha Motor,4.1,(1.6k),Automobile,Chennai +152 other locations
+590,Granules India Limited,3.8,(1.6k),Pharma,Hyderabad / Secunderabad +22 other locations
+591,Orange Business,4.2,(1.6k),IT Services & Consulting,Gurgaon / Gurugram +51 other locations
+592,Annapurna Finance,3.9,(1.6k),NBFC,Bhubaneswar +384 other locations
+593,Rane (Madras),3.9,(1.6k),Auto Components,Chennai +55 other locations
+594,Medanta the Medicity,4.0,(1.6k),Healthcare,Gurgaon / Gurugram +47 other locations
+595,Cushman & Wakefield,4.2,(1.6k),Real Estate,Gurgaon / Gurugram +44 other locations
+596,HighRadius,2.6,(1.6k),Software Product,Hyderabad / Secunderabad +16 other locations
+597,Frankfinn Institute of Air Hostess Training,3.9,(1.6k),Education & Training,Gurgaon / Gurugram +61 other locations
+598,DHL Express,4.1,(1.6k),Logistics,Mumbai +92 other locations
+599,JSW Bhushan Power & Steel,4.0,(1.6k),Iron & Steel,Jharsuguda +64 other locations
+600,Caterpillar Inc,4.1,(1.6k),Industrial Machinery,Chennai +44 other locations
+601,TTEC India,3.7,(1.6k),BPO,Ahmedabad +34 other locations
+602,KONE,4.1,(1.6k),Software Product,Chennai +72 other locations
+603,Tata Play,4.0,(1.6k),Broadcasting,Mumbai +222 other locations
+604,BA Continuum,3.9,(1.6k),IT Services & Consulting,Hyderabad / Secunderabad +18 other locations
+605,MagicBricks,4.1,(1.6k),Internet,Noida +34 other locations
+606,Hitachi Astemo,4.1,(1.6k),Auto Components,Neemrana +51 other locations
+607,Johnson & Johnson,4.0,(1.6k),Healthcare,Mumbai +169 other locations
+608,Matrimony.com,4.0,(1.6k),Internet,Chennai +64 other locations
+609,L.G.Balakrishnan & Bros,3.5,(1.6k),Auto Components,Coimbatore +60 other locations
+610,Procter & Gamble,4.0,(1.6k),FMCG,Mumbai +250 other locations
+611,Arvind Group,4.0,(1.6k),Fashion & Textile,Ahmedabad +92 other locations
+612,Compass Group Support Services,4.0,(1.6k),Facility Management Services,Bangalore / Bengaluru +75 other locations
+613,CG Power and Industrial Solutions,3.8,(1.6k),Electrical Equipment,Bhopal +90 other locations
+614,Wipro Enterprises Ltd,3.8,(1.6k),FMCG,Bangalore / Bengaluru +121 other locations
+615,Vardhman Fabrics,4.0,(1.6k),Fashion & Textile,Baddi +61 other locations
+616,Hero Motors Company,3.9,(1.6k),Automobile,Ghaziabad +228 other locations
+617,Chegg,4.1,(1.6k),EdTech,New Delhi +77 other locations
+618,Rungta Mines,4.0,(1.6k),Metals & Mining,Chaibasa +55 other locations
+619,CMA CGM,3.9,(1.6k),Ports & Shipping,Chennai +36 other locations
+620,HERE Technologies,3.8,(1.6k),IT Services & Consulting,Mumbai +19 other locations
+621,Suryoday Small Finance Bank,4.0,(1.6k),Banking,Mumbai +224 other locations
+622,IIFL SAMASTA,3.7,(1.6k),NBFC,Bangalore / Bengaluru +397 other locations
+623,BVG India,4.2,(1.6k),Facility Management Services,Pune +127 other locations
+624,Patanjali Foods,3.8,(1.6k),FMCG,Haridwar +226 other locations
+625,Belrise Industries,3.7,(1.6k),Auto Components,Pune +58 other locations
+626,Honda,4.1,(1.6k),Automobile,Gurgaon / Gurugram +226 other locations
+627,Emami,3.8,(1.6k),FMCG,Kolkata +173 other locations
+628,Clover Infotech,3.4,(1.6k),IT Services & Consulting,Mumbai +22 other locations
+629,Krishna Maruti,3.8,(1.6k),Auto Components,Gurgaon / Gurugram +50 other locations
+630,Tata Teleservices,3.8,(1.6k),Telecom,Mumbai +135 other locations
+631,Orchids International School,3.8,(1.6k),Education & Training,Bangalore / Bengaluru +34 other locations
+632,Wockhardt,3.7,(1.6k),Pharma,Aurangabad +82 other locations
+633,Marico,3.8,(1.6k),FMCG,Mumbai +179 other locations
+634,Coronis Ajuba Solutions,3.9,(1.6k),BPO,Chennai +31 other locations
+635,ReNew,4.3,(1.5k),Power,Gurgaon / Gurugram +105 other locations
+636,Welspun Living Limited,3.9,(1.5k),Fashion & Textile,Anjar +83 other locations
+637,Satin Creditcare Network,3.9,(1.5k),NBFC,Gurgaon / Gurugram +320 other locations
+638,Godrej Industries Group,3.9,(1.5k),Real Estate,Mumbai +148 other locations
+639,Veritas Finance,4.4,(1.5k),NBFC,Chennai +297 other locations
+640,Tata 1mg,3.6,(1.5k),Internet,Gurgaon / Gurugram +64 other locations
+641,Toyota Kirloskar Motor,4.3,(1.5k),Automobile,Bangalore / Bengaluru +89 other locations
+642,iOPEX Technologies,3.2,(1.5k),IT Services & Consulting,Chennai +16 other locations
+643,KFC,4.0,(1.5k),Hospitality,New Delhi +172 other locations
+644,Supreme Industries,4.0,(1.5k),Petrochemicals,Gwalior +121 other locations
+645,ZF Commercial Vehicle Control Systems,3.9,(1.5k),Auto Components,Chennai +48 other locations
+646,Goldman Sachs,3.4,(1.5k),Financial Services,Bangalore / Bengaluru +23 other locations
+647,Mercer,3.6,(1.5k),Management Consulting,New Delhi +17 other locations
+648,Relaxo Footwear,4.0,(1.5k),Fashion & Textile,New Delhi +155 other locations
+649,HCL Infosystems,4.0,(1.5k),IT Services & Consulting,Noida +104 other locations
+650,Marriott International,4.1,(1.5k),Hospitality,Bangalore / Bengaluru +90 other locations
+651,Dixon Technologies,3.9,(1.5k),Electronics Manufacturing,Noida +46 other locations
+652,Bajaj Capital,3.6,(1.5k),Financial Services,New Delhi +172 other locations
+653,Cemindia Projects,4.2,(1.5k),Engineering & Construction,Mumbai +88 other locations
+654,IFB,3.6,(1.5k),Consumer Electronics & Appliances,Bangalore / Bengaluru +174 other locations
+655,Broadridge Financial Solutions,3.8,(1.5k),FinTech,Hyderabad / Secunderabad +14 other locations
+656,Amul India,4.0,(1.5k),Food Processing,Ahmedabad +205 other locations
+657,NielsenIQ,3.5,(1.5k),Analytics & KPO,Chennai +52 other locations
+658,Asahi India Glass,3.8,(1.5k),Auto Components,Chennai +86 other locations
+659,Suguna Foods,4.0,(1.5k),Food Processing,Coimbatore +199 other locations
+660,Shriram Life Insurance,3.6,(1.5k),Insurance,Hyderabad / Secunderabad +318 other locations
+661,Teva Pharmaceuticals,3.9,(1.5k),Pharma,Bangalore / Bengaluru +52 other locations
+662,IndiaFirst Life Insurance,3.8,(1.5k),Insurance,Mumbai +239 other locations
+663,Oracle Cerner,3.4,(1.5k),Software Product,Bangalore / Bengaluru +7 other locations
+664,Dainik Bhaskar Group,4.1,(1.5k),Printing & Publishing,Bhopal +136 other locations
+665,Nayara Energy,4.2,(1.5k),Oil & Gas,Jamnagar +96 other locations
+666,Gujarat Fluorochemicals,3.9,(1.5k),Chemicals,Bharuch +32 other locations
+667,Tesco,3.6,(1.5k),Retail,Bangalore / Bengaluru +17 other locations
+668,Urban Company,3.4,(1.5k),Internet,Gurgaon / Gurugram +59 other locations
+669,XL Dynamics,3.5,(1.5k),IT Services & Consulting,Mumbai +32 other locations
+670,Bisleri,4.2,(1.5k),Beverage,Mumbai +175 other locations
+671,Lumax Industries,3.9,(1.5k),Auto Components,Gurgaon / Gurugram +41 other locations
+672,Kotak Mahindra Prime,3.9,(1.5k),NBFC,Mumbai +169 other locations
+673,Evalueserve,3.1,(1.5k),Analytics & KPO,Gurgaon / Gurugram +15 other locations
+674,Taurus BPO Services,4.2,(1.5k),BPO,Pune +23 other locations
+675,Max Fashion,4.1,(1.5k),Retail,Bangalore / Bengaluru +153 other locations
+676,Hinduja Leyland Finance,4.0,(1.5k),NBFC,Chennai +296 other locations
+677,Tanishq,4.2,(1.5k),Jewellery,Kolkata +233 other locations
+678,Steel Strips Wheels,3.7,(1.5k),Auto Components,Chennai +51 other locations
+679,GMR Group,4.0,(1.5k),Engineering & Construction,New Delhi +71 other locations
+680,Sanofi,4.0,(1.5k),Pharma,Hyderabad / Secunderabad +88 other locations
+681,Honeywell Technology Solutions,3.7,(1.5k),Industrial Automation,Bangalore / Bengaluru +18 other locations
+682,Ashoka Buildcon,4.1,(1.4k),Engineering & Construction,Nashik +152 other locations
+683,QualityKiosk Technologies,3.2,(1.4k),IT Services & Consulting,Mumbai +20 other locations
+684,Page Industries,4.2,(1.4k),Fashion & Textile,Bangalore / Bengaluru +163 other locations
+685,Oberoi Group of Hotels,4.1,(1.4k),Hospitality,New Delhi +38 other locations
+686,GE VERNOVA,4.1,(1.4k),Power,Bangalore / Bengaluru +81 other locations
+687,Karur Vysya Bank,3.5,(1.4k),Banking,Chennai +187 other locations
+688,Gland Pharma,3.9,(1.4k),Pharma,Hyderabad / Secunderabad +35 other locations
+689,Schindler,3.9,(1.4k),Industrial Machinery,Pune +70 other locations
+690,Canara Bank,3.5,(1.4k),Banking,Bangalore / Bengaluru +213 other locations
+691,Daimler India Commercial Vehicles,3.9,(1.4k),Automobile,Chennai +48 other locations
+692,Wheelseye Technology,3.5,(1.4k),Internet,Gurgaon / Gurugram +223 other locations
+693,ISS Facility Services,4.0,(1.4k),Facility Management Services,Mumbai +66 other locations
+694,SAI Life Sciences,3.9,(1.4k),Clinical Research,Hyderabad / Secunderabad +25 other locations
+695,Piramal Pharma,4.0,(1.4k),Pharma,Mumbai +83 other locations
+696,Tata Consumer Products,3.5,(1.4k),FMCG,Bangalore / Bengaluru +220 other locations
+697,Tata Group,4.2,(1.4k),IT Services & Consulting,Mumbai +169 other locations
+698,Aon,3.8,(1.4k),Management Consulting,Gurgaon / Gurugram +24 other locations
+699,NIIT,3.5,(1.4k),Education & Training,Gurgaon / Gurugram +102 other locations
+700,Devyani International,3.8,(1.4k),Hospitality,New Delhi +131 other locations
+701,Acmegrade,3.9,(1.4k),EdTech,Bangalore / Bengaluru +20 other locations
+702,Tata AutoComp Systems,3.8,(1.4k),Auto Components,Pune +43 other locations
+703,Indoco Remedies,3.4,(1.4k),Pharma,Mumbai +85 other locations
+704,Valeo,3.9,(1.4k),Auto Components,Chennai +23 other locations
+705,SHYAM METALICS AND ENERGY,3.4,(1.4k),Metals & Mining,Sambalpur +75 other locations
+706,Agilus Diagnostics,4.1,(1.4k),Healthcare,Mumbai +135 other locations
+707,Hyatt Regency,4.1,(1.4k),Hospitality,New Delhi +49 other locations
+708,AB InBev India,3.3,(1.4k),Beverage,Bangalore / Bengaluru +77 other locations
+709,Bharat Forge,3.8,(1.4k),Auto Components,Pune +29 other locations
+710,Sonata Software,3.4,(1.4k),IT Services & Consulting,Bangalore / Bengaluru +16 other locations
+711,IDC Technologies,3.1,(1.4k),IT Services & Consulting,Noida +66 other locations
+712,Narayana Educational Society,3.5,(1.4k),Education & Training,Hyderabad / Secunderabad +144 other locations
+713,Apco Infratech,3.8,(1.4k),Engineering & Construction,Lucknow +92 other locations
+714,Heritage Foods,4.1,(1.4k),Food Processing,Hyderabad / Secunderabad +124 other locations
+715,V5 Global Services,3.9,(1.4k),Recruitment,New Delhi +213 other locations
+716,Sony,4.2,(1.4k),Consumer Electronics & Appliances,New Delhi +144 other locations
+717,Chetu,3.4,(1.4k),Software Product,Noida +13 other locations
+718,Amneal Pharmaceuticals,4.2,(1.4k),Pharma,Ahmedabad +43 other locations
+719,Health Care Global Enterprises,4.1,(1.4k),Healthcare,Bangalore / Bengaluru +51 other locations
+720,J. Kumar Infraprojects,4.1,(1.4k),Engineering & Construction,Mumbai +40 other locations
+721,Xiaomi,3.8,(1.4k),Consumer Electronics & Appliances,Bangalore / Bengaluru +211 other locations
+722,Acuity Knowledge Partners,3.2,(1.4k),Analytics & KPO,Bangalore / Bengaluru +16 other locations
+723,CIE Automotive India Limited (Formerly known as Mahindra CIE Automotive Limited),3.6,(1.4k),Auto Components,Pune +47 other locations
+724,The Muthoot Group,3.6,(1.4k),Financial Services,New Delhi +307 other locations
+725,Airtel Payments Bank,3.8,(1.4k),Banking,Gurgaon / Gurugram +321 other locations
+726,Tietoevry,4.2,(1.4k),IT Services & Consulting,Pune +13 other locations
+727,TCS iON,3.9,(1.4k),IT Services & Consulting,Chennai +114 other locations
+728,VLCC,3.3,(1.4k),Beauty & Personal Care,New Delhi +111 other locations
+729,PNB Housing Finance,3.9,(1.4k),NBFC,New Delhi +168 other locations
+730,Jaquar,4.1,(1.4k),Building Material,Gurgaon / Gurugram +115 other locations
+731,FedEx Express,3.9,(1.4k),Logistics,Mumbai +93 other locations
+732,Happiest Minds Technologies,3.5,(1.4k),IT Services & Consulting,Bangalore / Bengaluru +17 other locations
+733,Amara Raja Energy & Mobility,4.0,(1.4k),Auto Components,Tirupati +92 other locations
+734,Indegene,3.3,(1.4k),Analytics & KPO,Bangalore / Bengaluru +32 other locations
+735,Unisys,3.5,(1.4k),IT Services & Consulting,Bangalore / Bengaluru +18 other locations
+736,Faurecia,3.9,(1.4k),Auto Components,Pune +28 other locations
+737,Morningstar,3.7,(1.4k),Financial Services,Mumbai +18 other locations
+738,Vfs Global Services,3.4,(1.4k),IT Services & Consulting,Mumbai +32 other locations
+739,Paytm Payments Bank,3.8,(1.4k),Banking,Noida +137 other locations
+740,Sansera Engineering,4.0,(1.4k),Auto Components,Bangalore / Bengaluru +28 other locations
+741,AtkinsRealis,3.7,(1.4k),Engineering & Construction,Bangalore / Bengaluru +55 other locations
+742,Altimetrik,3.6,(1.4k),IT Services & Consulting,Bangalore / Bengaluru +14 other locations
+743,Infogain,3.5,(1.3k),IT Services & Consulting,Noida +23 other locations
+744,Aforeserve,3.3,(1.3k),IT Services & Consulting,Mumbai +158 other locations
+745,Slk Software Services,3.2,(1.3k),IT Services & Consulting,Bangalore / Bengaluru +15 other locations
+746,Oracle Financial Services Software,3.4,(1.3k),Software Product,Bangalore / Bengaluru +21 other locations
+747,DCM Shriram,4.1,(1.3k),Chemicals,Bharuch +108 other locations
+748,Muthoot Microfin,4.1,(1.3k),NBFC,Kochi +374 other locations
+749,Northern Trust,3.5,(1.3k),Financial Services,Bangalore / Bengaluru +18 other locations
+750,Sheenlac Paints,4.2,(1.3k),Chemicals,Chennai +162 other locations
+751,JioMart,3.9,(1.3k),Retail,Mumbai +299 other locations
+752,Big Bazaar,4.3,(1.3k),Retail,New Delhi +159 other locations
+753,Kantar,3.5,(1.3k),Analytics & KPO,Bangalore / Bengaluru +44 other locations
+754,Sharekhan,3.7,(1.3k),Financial Services,Mumbai +113 other locations
+755,Adobe,3.8,(1.3k),Software Product,Bangalore / Bengaluru +21 other locations
+756,Worley,4.1,(1.3k),Engineering & Construction,Mumbai +54 other locations
+757,Collabera Talent Solutions,3.4,(1.3k),IT Services & Consulting,Vadodara +43 other locations
+758,SBFC Finance,3.7,(1.3k),NBFC,Mumbai +210 other locations
+759,EOSGlobe,2.9,(1.3k),BPO,Mumbai +29 other locations
+760,Bharat FIH,3.7,(1.3k),Electronics Manufacturing,Chennai +39 other locations
+761,Eaton,3.9,(1.3k),Electronics Manufacturing,Pune +22 other locations
+762,Amity University,3.6,(1.3k),Education & Training,Noida +85 other locations
+763,Fusion Finance,3.9,(1.3k),NBFC,New Delhi +330 other locations
+764,NSE.IT,3.5,(1.3k),IT Services & Consulting,Mumbai +152 other locations
+765,Continental Automotive Components,3.9,(1.3k),Auto Components,Bangalore / Bengaluru +21 other locations
+766,Unichem Laboratories,3.7,(1.3k),Pharma,Ghaziabad +77 other locations
+767,Fino Payments Bank,3.9,(1.3k),Banking,Mumbai +265 other locations
+768,Nykaa,3.4,(1.3k),Internet,Mumbai +114 other locations
+769,MedPlus,3.6,(1.3k),Retail,Hyderabad / Secunderabad +132 other locations
+770,GE,4.2,(1.3k),Defence & Aerospace,Bangalore / Bengaluru +76 other locations
+771,Bajaj Housing Finance,3.6,(1.3k),NBFC,Pune +166 other locations
+772,Aditya Birla Finance,3.9,(1.3k),NBFC,Mumbai +202 other locations
+773,TÜV SÜD,4.0,(1.3k),Engineering & Construction,Bangalore / Bengaluru +125 other locations
+774,Hindware Limited,3.9,(1.3k),Building Material,Hyderabad / Secunderabad +132 other locations
+775,Iffco Tokio General Insurance Co.,3.7,(1.3k),Insurance,Gurgaon / Gurugram +274 other locations
+776,TEKsystems,3.2,(1.3k),IT Services & Consulting,Bangalore / Bengaluru +18 other locations
+777,Kalpataru Limited,4.3,(1.3k),Real Estate,Mumbai +83 other locations
+778,Burger King,3.9,(1.3k),Hospitality,New Delhi +107 other locations
+779,iMerit,3.2,(1.3k),IT Services & Consulting,Kolkata +20 other locations
